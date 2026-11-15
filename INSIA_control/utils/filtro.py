@@ -1,4 +1,5 @@
 import os
+from INSIA_control.utils.rutas import ruta_diccionario
 import struct
 import yaml
 
@@ -22,7 +23,7 @@ dic_format = {
 class Decoder:
     def __init__(self, dictionary, cobid=0):
         self.dic_parameters = {}
-        with open(os.getenv('ROS_WS') + '/src/INSIA_control/INSIA_control/diccionarios/' + dictionary) as f:
+        with open(ruta_diccionario(dictionary)) as f:
             parameters = yaml.load(f, Loader=yaml.FullLoader)
         for i in parameters.keys():  # cobid
             for j in parameters[i].keys():  # index

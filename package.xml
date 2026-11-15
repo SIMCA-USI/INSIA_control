@@ -5,7 +5,7 @@
   <version>0.0.0</version>
   <description>Nodo de control universal INSIA</description>
   <maintainer email="alfredo.valle@upm.es">Alfredo Valle Barrio</maintainer>
-  <license>TODO: License declaration</license>
+  <license>GPL-3.0-only</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
   <build_depend>rclpy</build_depend>

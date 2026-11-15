@@ -1,4 +1,5 @@
 import os
+from INSIA_control.utils.rutas import ruta_diccionario
 import struct
 from traceback import format_exc
 
@@ -15,7 +16,7 @@ from INSIA_control.utils.utils import make_can_msg
 
 
 def load_gears(dictionary, big_endian=False):
-    with open(os.getenv('ROS_WS') + '/src/INSIA_control/INSIA_control/diccionarios/' + dictionary) as f:
+    with open(ruta_diccionario(dictionary)) as f:
         dictionary_loaded = yaml.load(f, Loader=yaml.FullLoader)
     if big_endian:
         for item in dictionary_loaded:
